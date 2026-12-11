@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#1b3a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="14" fill="url(#bg)"/>
+  <g fill="#f2c811" opacity="0.9">
+    <rect x="690" y="120" width="22" height="50" rx="3"/>
+    <rect x="722" y="95" width="22" height="75" rx="3"/>
+    <rect x="754" y="70" width="22" height="100" rx="3"/>
+    <rect x="786" y="45" width="22" height="125" rx="3"/>
+    <rect x="818" y="30" width="22" height="140" rx="3"/>
+  </g>
+  <polyline points="680,135 733,110 765,88 797,60 829,42" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <text x="50" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Victor Garcia</text>
+  <text x="50" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#f2c811">Analista de Dados | SQL · Power BI · Python</text>
+  <text x="50" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a9bcd0">Fortaleza-CE · dados brutos em decisões de negócio</text>
+</svg>
