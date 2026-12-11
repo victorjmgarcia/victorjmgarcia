@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
+  <rect width="900" height="150" rx="12" fill="#1a1b27"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="112" y="72" font-size="38" font-weight="700" fill="#f2c811">5</text>
+    <text x="112" y="104" font-size="15" fill="#a9b1d6">projetos publicados</text>
+    <text x="337" y="72" font-size="38" font-weight="700" fill="#70a5fd">342 mil</text>
+    <text x="337" y="104" font-size="15" fill="#a9b1d6">sinistros analisados (PRF)</text>
+    <text x="562" y="72" font-size="38" font-weight="700" fill="#bf91f3">100 mil</text>
+    <text x="562" y="104" font-size="15" fill="#a9b1d6">pedidos e-commerce (Olist)</text>
+    <text x="787" y="72" font-size="38" font-weight="700" fill="#38bdae">3</text>
+    <text x="787" y="104" font-size="15" fill="#a9b1d6">dashboards interativos</text>
+  </g>
+  <g stroke="#2f3349" stroke-width="2"><line x1="225" y1="40" x2="225" y2="110"/><line x1="450" y1="40" x2="450" y2="110"/><line x1="675" y1="40" x2="675" y2="110"/></g>
+</svg>
